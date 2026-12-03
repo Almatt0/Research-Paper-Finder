@@ -1,0 +1,250 @@
+<!doctype html>
+<!--
+Student Names: [Student 1], [Student 2], [Student 3]
+Student IDs: [ID 1], [ID 2], [ID 3]
+Course: PED 379 — Web Programming
+Section: [Section number]
+Assignment: Midterm 2 Project
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find, save, and cite real academic publications with ResearchFinder and Crossref.">
+  <meta name="theme-color" content="#0f172a">
+  <title>Research Paper Finder | ResearchFinder</title>
+  <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 7v13m0-13C9 4 6 4 3 5v13c3-1 6-1 9 2m0-13c3-3 6-3 9-2v13c-3-1-6-1-9 2"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 4.5 4.5"/></symbol>
+    <symbol id="icon-bookmark" viewBox="0 0 24 24"><path d="M6 5a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v15l-6-4-6 4z"/></symbol>
+    <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="icon-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5m0 4h.01"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-inbox" viewBox="0 0 24 24"><path d="M4 13l2-7h12l2 7v5H4zm0 0h5l1 2h4l1-2h5"/></symbol>
+    <symbol id="icon-filter" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><path d="M8 5v4m8 1v4m-6 1v4"/></symbol>
+    <symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 4 9 5-9 5-9-5zm-9 9 9 5 9-5M3 17l9 5 9-5"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v5c0 5-4 8-8 10-4-2-8-5-8-10V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></symbol>
+    <symbol id="icon-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+    <symbol id="icon-document" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zm8 0v5h4M9 12h6m-6 4h6"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="home">
+    <div class="shell header-inner">
+      <a class="brand" href="#home"><img src="assets/images/mark.svg" alt="" width="36" height="36"><span>Research<span>Finder</span></span></a>
+      <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="site-nav" aria-expanded="false">
+        <svg class="icon" aria-hidden="true"><use href="#icon-menu"></use></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#search">Search</a><a href="#saved">Saved Papers</a><a href="#about">About</a>
+      </nav>
+      <button class="button button-secondary profile-button" id="profile-button" type="button" aria-label="Local profiles" aria-haspopup="dialog">
+        <svg class="icon" aria-hidden="true"><use href="#icon-user"></use></svg><span id="profile-button-label">Profiles</span>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">Discover research.<br><em>Expand your knowledge.</em></h1>
+          <p>Find academic papers, explore scientific publications, and build your research with confidence.</p>
+          <a class="button hero-button" href="#search"><svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>Explore Research</a>
+        </div>
+        <img class="hero-art" src="assets/images/research-network.svg" width="520" height="320" alt="">
+      </div>
+    </section>
+    <div class="benefits">
+      <ul class="shell benefit-list" aria-label="ResearchFinder features">
+        <li><svg class="icon" aria-hidden="true"><use href="#icon-layers"></use></svg>Powered by Crossref</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#icon-document"></use></svg>Real Academic Publications</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#icon-check"></use></svg>Free to Use</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#icon-shield"></use></svg>No Registration Required</li>
+      </ul>
+    </div>
+
+    <section class="shell section search-section" id="search" aria-labelledby="search-heading">
+      <div class="section-heading">
+        <h2 id="search-heading">Find research papers</h2>
+        <p>Search academic publications by topic, year, or relevance.</p>
+      </div>
+      <div class="search-grid">
+        <div class="search-sidebar">
+          <form id="search-form" class="panel search-form" aria-labelledby="form-heading" novalidate>
+            <h3 id="form-heading"><svg class="icon" aria-hidden="true"><use href="#icon-filter"></use></svg>Search filters</h3>
+            <div class="field">
+              <label for="topic">Research Topic <span class="required-mark" aria-hidden="true">*</span></label>
+              <div class="input-with-icon">
+                <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+                <input id="topic" name="topic" type="text" placeholder="e.g. Artificial Intelligence in Education" required minlength="3" aria-describedby="topic-error">
+              </div>
+              <p class="field-error" id="topic-error"></p>
+            </div>
+            <div class="year-grid">
+              <div class="field">
+                <label for="from-year">From Year</label>
+                <input id="from-year" name="from-year" type="number" min="1900" step="1" placeholder="Any year" aria-describedby="from-year-error">
+                <p class="field-error" id="from-year-error"></p>
+              </div>
+              <div class="field">
+                <label for="to-year">To Year</label>
+                <input id="to-year" name="to-year" type="number" min="1900" step="1" placeholder="Any year" aria-describedby="to-year-error">
+                <p class="field-error" id="to-year-error"></p>
+              </div>
+            </div>
+            <div class="field">
+              <label for="rows">Number of Results</label>
+              <input id="rows" name="rows" type="number" min="1" max="20" step="1" value="10" required aria-describedby="rows-error">
+              <p class="field-error" id="rows-error"></p>
+            </div>
+            <div class="field">
+              <label for="sort">Sort By</label>
+              <select id="sort" name="sort" aria-describedby="sort-error"><option value="score">Relevance</option><option value="published">Newest First</option></select>
+              <p class="field-error" id="sort-error"></p>
+            </div>
+            <div class="form-buttons">
+              <button class="button button-primary" type="submit"><svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>Search Papers</button>
+              <button class="button button-text" id="reset-filters" type="reset">Reset Filters</button>
+            </div>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+          <section class="panel history-panel" aria-labelledby="history-heading">
+            <div class="history-heading">
+              <h3 id="history-heading"><svg class="icon" aria-hidden="true"><use href="#icon-clock"></use></svg>Recent Searches</h3>
+              <button class="button button-text" id="clear-history" type="button" hidden>Clear History</button>
+            </div>
+            <ul id="recent-list"></ul>
+            <p class="history-empty">No recent searches yet.</p>
+          </section>
+        </div>
+
+        <section class="panel results-panel" aria-labelledby="results-title">
+          <div class="results-heading">
+            <div>
+              <h3 id="results-title">Search Results</h3>
+              <p id="results-status" role="status"></p>
+              <p id="results-topic"></p>
+            </div>
+            <div id="filter-wrap" class="input-with-icon filter-wrap" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+              <label class="visually-hidden" for="filter-results">Filter loaded results</label>
+              <input id="filter-results" type="search" placeholder="Filter results…">
+            </div>
+          </div>
+          <div id="results-content"></div>
+          <p id="pagination-status" class="pagination-status" role="status"></p>
+          <button class="button button-secondary load-more" id="load-more" type="button" hidden>Load More Papers</button>
+        </section>
+      </div>
+      <template id="initial-state">
+        <div class="state-panel initial-panel">
+          <div class="state-icon">
+            <svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>
+            <svg class="icon state-spark" aria-hidden="true"><use href="#icon-spark"></use></svg>
+          </div>
+          <h4>Your next discovery starts here.</h4>
+          <p>Enter a research topic to explore academic publications.</p>
+          <div class="topic-list" aria-label="Example research topics">
+            <button type="button" data-topic="Artificial Intelligence in Education">Artificial Intelligence in Education</button>
+            <button type="button" data-topic="Machine Learning">Machine Learning</button>
+            <button type="button" data-topic="Climate Change">Climate Change</button>
+            <button type="button" data-topic="Educational Psychology">Educational Psychology</button>
+            <button type="button" data-topic="Cybersecurity">Cybersecurity</button>
+          </div>
+        </div>
+      </template>
+    </section>
+
+    <section class="shell section saved-section" id="saved" aria-labelledby="saved-heading">
+      <div class="section-heading">
+        <h2 id="saved-heading">Saved Papers <span class="saved-count" id="saved-count" aria-live="polite">0</span></h2>
+        <p>Keep useful publications together for your next assignment.</p>
+      </div>
+      <div id="saved-list"></div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="shell about-inner">
+        <div class="section-heading">
+          <h2 id="about-heading">About ResearchFinder</h2>
+          <p>ResearchFinder helps university students, school students, and researchers discover relevant literature and organize sources for assignments and research projects.</p>
+          <p>Crossref’s public REST API supplies publication metadata such as titles, authors, and DOIs. You can use those records to find sources, save promising papers, and build citations.</p>
+        </div>
+        <div class="panel how-panel">
+          <h3>How It Works</h3>
+          <ol class="step-list">
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>Enter your research topic.</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-layers"></use></svg>Explore academic publications.</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-bookmark"></use></svg>Save and cite useful papers.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <a class="brand" href="#home"><img src="assets/images/mark.svg" alt="" width="36" height="36"><span>Research<span>Finder</span></span></a>
+        <p>PED 379 — Web Programming<br>Midterm 2 Project · SDU University<br>Section: [Section number]</p>
+      </div>
+      <div>
+        <h2>Team Members</h2>
+        <ul>
+          <li>Ulan Maken   · 240116072 </li><li>Almat Mynbaev  · 240116044</li><li>Uljan  · [2401160]</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project Resources</h2>
+        <ul>
+          <li><a href="https://www.crossref.org/" target="_blank" rel="noopener noreferrer">Crossref</a></li>
+          <li>GitHub repository: [Add repository URL]</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="profile-dialog" aria-labelledby="profile-title" aria-describedby="profile-description">
+    <div class="dialog-heading">
+      <h2 id="profile-title">Local profiles</h2>
+      <button class="icon-button" id="profile-close" type="button" aria-label="Close profiles">
+        <svg class="icon" aria-hidden="true"><use href="#icon-x"></use></svg>
+      </button>
+    </div>
+    <p id="profile-description">Keep separate bookmarks and search history in this browser. Anyone with access to this browser can open a local profile by name.</p>
+    <form id="profile-form" novalidate>
+      <div class="field">
+        <label for="profile-name">Profile name</label>
+        <input id="profile-name" name="profile-name" type="text" maxlength="32" aria-describedby="profile-error" required autocomplete="off">
+        <p class="field-error" id="profile-error" role="status"></p>
+      </div>
+      <div class="profile-actions">
+        <button class="button button-primary" id="profile-sign-in" type="submit">Sign in</button>
+        <button class="button button-secondary" id="profile-register" type="submit">Create profile</button>
+      </div>
+    </form>
+    <div id="profile-current" hidden>
+      <p>Signed in as <strong id="profile-current-name"></strong>.</p>
+      <button class="button button-secondary" id="profile-sign-out" type="button">Sign out</button>
+    </div>
+  </dialog>
+  <dialog id="citation-dialog" aria-labelledby="citation-title">
+    <h2 id="citation-title">Copy citation manually</h2>
+    <p>Clipboard access is unavailable. Select and copy the citation below.</p>
+    <label class="visually-hidden" for="citation-text">Citation text</label>
+    <textarea id="citation-text" rows="5" readonly></textarea>
+    <button type="button" class="button button-primary" id="citation-close">Close</button>
+  </dialog>
+</body>
+</html>

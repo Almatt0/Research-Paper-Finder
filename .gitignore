@@ -1,0 +1,27 @@
+# Local and system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Credentials and local overrides
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# Temporary files and generated output
+*.log
+*.tmp
+.cache/
+__pycache__/
+node_modules/
+coverage/
+playwright-report/
+test-results/
+dist/
