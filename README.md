@@ -120,11 +120,7 @@ Section: [Your section number]
 - **Mynbaev Almat** — Responsible for Crossref API integration, Fetch API, asynchronous JavaScript operations, rendering search results, handling API states, and project documentation.
 
 All team members participated in reviewing, testing, and understanding the project functionality.
-## Individual Contributions
 
-- **[Student 1]** — [Describe completed changes, testing, and applicable commit links.]
-- **[Student 2]** — [Describe completed changes, testing, and applicable commit links.]
-- **[Student 3]** — [Describe completed changes, testing, and applicable commit links.]
 
 ## Canva Design Reference
 
@@ -141,8 +137,8 @@ Canva design **[Add the Canva share URL or export location]**
 
 ## Live Application Link
 
-- **GitHub repository** — [Add the real repository URL]
-- **GitHub Pages** — [Add the live application URL after deployment]
+- **GitHub repository** — https://github.com/Almatt0/Research-Paper-Finder
+- **GitHub Pages** — https://almatt0.github.io/Research-Paper-Finder/
 
 ## Testing Checklist
 
