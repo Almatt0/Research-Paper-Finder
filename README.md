@@ -105,7 +105,7 @@ The form uses `novalidate` and handles `submit` in JavaScript. The topic needs a
 
 ## Team Members and Roles
 
-Section: [Your section number]
+Section: 02
 
 | Student | Student ID | Role |
 |---|---|---|
