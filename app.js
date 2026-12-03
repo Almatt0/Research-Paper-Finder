@@ -944,3 +944,7 @@ showInitialState();
 renderSavedPapers();
 renderRecentSearches();
 renderProfileControls();
+// Get the total number of saved papers.
+function getSavedPapersCount() {
+    return savedPapers.length;
+}
