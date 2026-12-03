@@ -122,19 +122,11 @@ Section: [Your section number]
 All team members participated in reviewing, testing, and understanding the project functionality.
 
 
-## Canva Design Reference
+## Canva Design
 
-The project screenshots show the implemented site and serve as visual references for recreating the layout in Canva. Use editable Canva elements to reproduce the navy text (`#0F172A`), blue controls (`#2563EB`), light background (`#F8FAFC`), and white cards. Keep the sidebar and results aligned in the desktop artboard and stacked in the mobile artboard. Add a real Canva share link or export after completing the design.
+You can view our project design here:
 
-- [Desktop reference](assets/images/design-desktop.png)
-- [Mobile reference](assets/images/design-mobile.png)
-- [Loading reference](assets/images/design-loading.png)
-- [Success reference](assets/images/design-success.png)
-- [Empty reference](assets/images/design-empty.png)
-- [Error reference](assets/images/design-error.png)
-
-Canva design **[Add the Canva share URL or export location]**
-
+[Research-Paper-Finder — Canva Design](https://canva.link/splpujvxpzjv61a)
 ## Live Application Link
 
 - **GitHub repository** — https://github.com/Almatt0/Research-Paper-Finder
