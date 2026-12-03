@@ -132,27 +132,19 @@ You can view our project design here:
 - **GitHub repository** — https://github.com/Almatt0/Research-Paper-Finder
 - **GitHub Pages** — https://almatt0.github.io/Research-Paper-Finder/
 
-## Testing Checklist
+## Test Checklist
 
-OpenAI Codex ran eight automated verification groups in Chromium. A real Crossref request returned HTTP 200 and rendered four papers. Controlled browser responses covered loading, empty results, network and HTTP errors, retry, pagination, and missing metadata. The checks also covered form validation, keyboard navigation, responsive layouts at the five specified widths, saved papers and history across reloads, result filtering, and both clipboard paths. Local profile checks covered registration, sign-in, sign-out, duplicate names, separation of profile and guest data, and blocked browser storage. JavaScript syntax passed `node --check` and the browser reported no unexpected console errors during these flows. The cloud test browser accepted its test proxy's certificate in the test profile. The site uses the browser's default HTTPS verification.
+The following tests were performed manually:
 
-Use this checklist to repeat verification locally and after deployment. Clear and save test data only in a browser profile you control.
+- [x] Search papers by research topic
+- [x] Form validation — empty topic
+- [x] Save papers
+- [x] Remove saved papers
+- [x] Loading state
+- [x] Error state — network connection unavailable
+- [x] Responsive design — mobile screen size
 
-- [ ] Start the static server, open the site, and verify that styles and script load.
-- [ ] Follow Home, Search, Saved Papers, About, Explore Research, and footer links. Check the mobile menu with a pointer and keyboard.
-- [ ] Submit a blank topic and a two-character topic. Check that errors appear next to the topic and that no request is sent.
-- [ ] Try years outside the allowed range, a fractional year, and a reversed year range. Try result counts of 0, 21, and 1.5. Correct the values and check that the errors disappear.
-- [ ] Run a live Crossref search. Confirm the loading and success states, visible topic and count, publication fields, and DOI links.
-- [ ] Exercise the empty state using a search with no matches or a controlled empty response in browser testing. Exercise the error state by blocking the request, then restore the connection and use Try Again.
-- [ ] Copy a citation and compare it with the metadata. Deny clipboard access or use an environment where it is unavailable and verify the manual copy option.
-- [ ] Save a paper, attempt to save the same DOI again, reload the page, and remove the paper.
-- [ ] Create two profiles and confirm that each profile and guest mode show their own saved papers and recent searches. Check sign-in by name, duplicate names, sign-out, and reload.
-- [ ] Run successful searches with different settings, restore settings from a history item, reload to check persistence, then clear the history.
-- [ ] Load another page, confirm that new papers append without duplicate DOIs, and check that the control disappears when the response indicates no more results.
-- [ ] Filter loaded papers by text and confirm that no new Crossref request is sent.
-- [ ] Check widths of 1440, 1024, 768, 390, and 320 px for overflow, readable cards, and usable controls. Check keyboard focus and reduced motion.
-- [ ] Run `node --check app.js` if Node.js is available. Check the browser console for uncaught errors during the flows above.
-
+All seven manual test scenarios passed during testing.
 ## AI Assistance Disclosure
 
 ## AI Assistance Disclosure
