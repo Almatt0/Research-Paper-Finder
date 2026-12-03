@@ -162,4 +162,6 @@ Use this checklist to repeat verification locally and after deployment. Clear an
 
 ## AI Assistance Disclosure
 
-OpenAI Codex planned and designed the interface, generated the initial source code and documentation, implemented local profiles, ran browser checks, and prepared screenshots of the implemented site. It also debugged and refined the implementation during verification. Record the team's actual implementation, review, and verification work in Individual Contributions. Add any further AI assistance used by the team according to course requirements.
+## AI Assistance Disclosure
+
+AI tools were used during the development of this project to assist with coding, debugging, documentation, and improving the user interface. All team members are responsible for reviewing, understanding, testing, and explaining the submitted code. The final project was reviewed and tested by the team.
