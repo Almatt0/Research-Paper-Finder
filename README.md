@@ -105,16 +105,21 @@ The form uses `novalidate` and handles `submit` in JavaScript. The topic needs a
 
 ## Team Members and Roles
 
-Section **[Section number]**
+Section: [Your section number]
 
-| Student | Student ID | Suggested work to complete |
-| --- | --- | --- |
-| [Student 1] | [ID 1] | HTML structure, CSS, desktop layout, and responsive design |
-| [Student 2] | [ID 2] | Search form, JavaScript validation, navigation, and LocalStorage |
-| [Student 3] | [ID 3] | API integration, DOM rendering, API states, and documentation |
+| Student | Student ID | Role |
+|---|---|---|
+| Omirtay Ulzhan | 240116037 | HTML structure, CSS styling, responsive design, and UI components |
+| Maken Ulan | 240116072 | JavaScript form validation, navigation, LocalStorage, and saved papers functionality |
+| Mynbaev Almat | 240116044 | Crossref API integration, asynchronous requests, search results rendering, error handling, and project documentation |
 
-Each team member should contribute to the Canva design, test the project, and practice explaining or changing their part of the code. Make incremental commits that represent completed work.
+## Individual Contributions
 
+- **Omirtay Ulzhan** — Responsible for the HTML page structure, CSS styling, responsive layouts, and visual interface design.
+- **Maken Ulan** — Responsible for JavaScript form validation, navigation functionality, local profiles, saved papers, and search history.
+- **Mynbaev Almat** — Responsible for Crossref API integration, Fetch API, asynchronous JavaScript operations, rendering search results, handling API states, and project documentation.
+
+All team members participated in reviewing, testing, and understanding the project functionality.
 ## Individual Contributions
 
 - **[Student 1]** — [Describe completed changes, testing, and applicable commit links.]
