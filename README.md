@@ -145,7 +145,7 @@ The following tests were performed manually:
 - [x] Responsive design — mobile screen size
 
 All seven manual test scenarios passed during testing.
-## AI Assistance Disclosure
+
 
 ## AI Assistance Disclosure
 
