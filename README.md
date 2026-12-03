@@ -19,6 +19,9 @@ University students, graduate students, researchers, and school students working
 - Save or remove papers in the current browser and browse the Saved Papers section.
 - Restore the form settings from the five most recent successful searches or clear the history. Submit the restored settings to run the search again.
 - Load additional pages without duplicating papers. Filter already loaded articles instantly.
+- Validate search topics, publication years, and result limits before submitting a request.
+- Display Initial, Loading, Success, Empty, and Error interface states.
+- Cancel requests that exceed the 20-second timeout and provide retry controls when requests fail.
 - Navigate between Home, Search, Saved Papers, and About on desktop or through the mobile menu.
 
 ## Technologies Used
